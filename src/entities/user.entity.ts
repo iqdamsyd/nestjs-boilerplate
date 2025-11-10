@@ -1,8 +1,8 @@
 import { Column, Entity, PrimaryGeneratedColumn } from 'typeorm';
-import { BaseDto } from './base.entity';
+import { Base } from './base.entity';
 
-@Entity()
-export class User extends BaseDto {
+@Entity('users')
+export class User extends Base {
   @PrimaryGeneratedColumn('uuid')
   id: string;
 

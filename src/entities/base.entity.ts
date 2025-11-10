@@ -1,6 +1,6 @@
 import { CreateDateColumn, DeleteDateColumn, UpdateDateColumn } from 'typeorm';
 
-export class BaseDto {
+export class Base {
   @CreateDateColumn()
   created_at: Date;
 
